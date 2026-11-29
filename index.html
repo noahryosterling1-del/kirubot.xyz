@@ -5,323 +5,258 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#080808">
-
-    <title>Kiru Bot — Your Discord, Elevated.</title>
-    <meta name="description" content="Kiru is an all-in-one Discord bot built for moderation, automation, and community management.">
-
+    <title>Kiru Bot — One Bot. Every Tool.</title>
+    <meta name="description" content="Kiru is an all-in-one Discord bot for moderation, automation and community management.">
     <link rel="stylesheet" href="/style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 </head>
-
 <body>
 
-    <!-- Background -->
-    <div class="background-glow"></div>
-    <div class="noise"></div>
+<header class="navbar">
+    <a href="/" class="logo">KIRU<span>.</span></a>
 
-    <!-- Navigation -->
-    <header class="navbar">
-        <a href="/" class="logo">
-            KIRU<span>.</span>
-        </a>
+    <nav class="nav-links" id="navLinks">
+        <a href="/" class="active">Home</a>
+        <a href="#features">Features</a>
+        <a href="#commands">Commands</a>
+        <a href="/docs">Docs</a>
+        <a href="YOUR_SUPPORT_INVITE" target="_blank">Support</a>
+    </nav>
 
-        <nav class="nav-links">
-            <a href="/" class="active">Home</a>
+    <a href="YOUR_BOT_INVITE" class="nav-invite">Add to Discord <span>↗</span></a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+    </button>
+</header>
+
+<main>
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-tag">
+                <span class="online-dot"></span>
+                THE ALL-IN-ONE DISCORD BOT
+            </div>
+
+            <h1>ONE BOT.<br><span>EVERY TOOL.</span></h1>
+
+            <p class="hero-description">
+                Meet Kiru — the ultimate all-in-one Discord companion.
+                Manage your community, automate your server, and bring
+                everything together in one place.
+            </p>
+
+            <div class="hero-actions">
+                <a href="YOUR_BOT_INVITE" class="button button-light">
+                    Add to Discord <span>↗</span>
+                </a>
+                <a href="/docs" class="button button-dark">
+                    Explore Documentation
+                </a>
+            </div>
+
+            <div class="hero-caption">
+                <span class="caption-line"></span>
+                BUILT TO MAKE YOUR SERVER BETTER.
+            </div>
+        </div>
+
+        <div class="hero-art">
+            <div class="art-glow"></div>
+            <div class="art-frame">
+                <img src="/anime-boy.png" alt="Kiru anime character artwork">
+                <div class="art-gradient"></div>
+                <div class="art-label">
+                    <span>KIRU PROJECT</span>
+                    <span>001 / 2026</span>
+                </div>
+            </div>
+            <div class="art-floating">
+                <span class="floating-symbol">✦</span>
+                <div>
+                    <strong>Meet Kiru.</strong>
+                    <small>Your server companion.</small>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="stats">
+        <div class="stat">
+            <strong>01</strong>
+            <span>BOT. ALL FEATURES.</span>
+        </div>
+        <div class="stat">
+            <strong>24/7</strong>
+            <span>BUILT FOR AVAILABILITY</span>
+        </div>
+        <div class="stat">
+            <strong>100<span>+</span></strong>
+            <span>TOOLS & POSSIBILITIES</span>
+        </div>
+        <div class="stat">
+            <strong>∞</strong>
+            <span>ROOM TO GROW</span>
+        </div>
+    </section>
+
+    <section class="section features-section" id="features">
+        <div class="section-top">
+            <div>
+                <span class="eyebrow">01 / FEATURES</span>
+                <h2>Everything you need.<br><span>Nothing you don't.</span></h2>
+            </div>
+            <p>
+                From server protection to community tools,
+                Kiru brings your essential Discord features together.
+            </p>
+        </div>
+
+        <div class="feature-grid">
+            <article class="feature-card">
+                <span class="feature-index">01</span>
+                <div class="feature-icon">⌘</div>
+                <h3>Moderation</h3>
+                <p>Manage your server with moderation tools designed to help keep your community organized.</p>
+            </article>
+
+            <article class="feature-card">
+                <span class="feature-index">02</span>
+                <div class="feature-icon">◈</div>
+                <h3>Automod</h3>
+                <p>Configure automated moderation tools to help maintain your server rules.</p>
+            </article>
+
+            <article class="feature-card">
+                <span class="feature-index">03</span>
+                <div class="feature-icon">⚙</div>
+                <h3>Automation</h3>
+                <p>Reduce repetitive work with useful server automation and management features.</p>
+            </article>
+
+            <article class="feature-card">
+                <span class="feature-index">04</span>
+                <div class="feature-icon">◇</div>
+                <h3>Community</h3>
+                <p>Give your members helpful tools and ways to participate in your community.</p>
+            </article>
+
+            <article class="feature-card">
+                <span class="feature-index">05</span>
+                <div class="feature-icon">⌁</div>
+                <h3>Logging</h3>
+                <p>Keep useful records of supported server events in your chosen channels.</p>
+            </article>
+
+            <article class="feature-card">
+                <span class="feature-index">06</span>
+                <div class="feature-icon">✧</div>
+                <h3>Customization</h3>
+                <p>Configure available features to fit the needs and style of your server.</p>
+            </article>
+        </div>
+    </section>
+
+    <section class="commands-section" id="commands">
+        <div class="commands-inner">
+            <div class="commands-copy">
+                <span class="eyebrow">02 / COMMANDS</span>
+                <h2>Your server.<br><span>Your control.</span></h2>
+                <p>
+                    Access Kiru's tools through commands.
+                    Browse the documentation to learn how to use
+                    and configure the available features.
+                </p>
+                <a href="/docs" class="text-link">EXPLORE DOCUMENTATION <span>↗</span></a>
+            </div>
+
+            <div class="terminal">
+                <div class="terminal-header">
+                    <div class="terminal-dots"><i></i><i></i><i></i></div>
+                    <span>KIRU / COMMANDS</span>
+                    <span>01.0</span>
+                </div>
+                <div class="terminal-body">
+                    <p class="terminal-comment">// COMMAND PREVIEW</p>
+                    <p><b>/help</b><span>View available commands</span></p>
+                    <p><b>/ping</b><span>Check bot latency</span></p>
+                    <p><b>/userinfo</b><span>View user information</span></p>
+                    <p><b>/serverinfo</b><span>View server information</span></p>
+                    <p><b>/help moderation</b><span>Explore moderation tools</span></p>
+                    <div class="terminal-separator"></div>
+                    <div class="terminal-ready"><span>●</span> KIRU IS READY.</div>
+                    <small>Example command names — check the live bot for supported commands.</small>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="meet-section">
+        <div class="meet-content">
+            <span class="eyebrow">03 / GET STARTED</span>
+            <h2>Meet <span>Kiru.</span></h2>
+            <p>
+                Give your Discord server the tools it needs.
+                Invite Kiru and start building a better community experience.
+            </p>
+            <a href="YOUR_BOT_INVITE" class="button button-light">
+                Invite Kiru <span>↗</span>
+            </a>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="footer-main">
+        <div class="footer-brand">
+            <a href="/" class="logo">KIRU<span>.</span></a>
+            <p>One bot. Every tool.</p>
+        </div>
+
+        <div class="footer-column">
+            <h4>GENERAL</h4>
+            <a href="/">Home</a>
             <a href="/docs">Documentation</a>
-            <a href="/terms">Terms</a>
-            <a href="/privacy">Privacy</a>
-        </nav>
-
-        <a href="YOUR_BOT_INVITE" class="nav-button">
-            Add to Discord <span>↗</span>
-        </a>
-
-        <button class="mobile-menu" id="menuButton" aria-label="Toggle navigation">
-            <span></span>
-            <span></span>
-            <span></span>
-        </button>
-    </header>
-
-    <!-- Hero -->
-    <main>
-        <section class="hero">
-
-            <div class="hero-content">
-                <div class="status-label">
-                    <span class="status-dot"></span>
-                    YOUR ALL-IN-ONE DISCORD BOT
-                </div>
-
-                <h1>
-                    Your Discord.<br>
-                    <span>Elevated.</span>
-                </h1>
-
-                <p class="hero-description">
-                    Meet Kiru. A powerful all-in-one Discord bot designed
-                    to simplify moderation, automate your server, and
-                    create a better community experience.
-                </p>
-
-                <div class="hero-buttons">
-                    <a href="YOUR_BOT_INVITE" class="primary-button">
-                        Add Kiru to Discord <span>↗</span>
-                    </a>
-
-                    <a href="/docs" class="secondary-button">
-                        Explore Documentation
-                    </a>
-                </div>
-
-                <div class="hero-note">
-                    <span class="note-line"></span>
-                    BUILT FOR COMMUNITIES. DESIGNED FOR CONTROL.
-                </div>
-            </div>
-
-            <div class="hero-visual">
-                <div class="visual-glow"></div>
-
-                <div class="image-frame">
-                    <img src="/anime-boy.png" alt="Kiru Bot anime-inspired artwork"
-                         onerror="this.style.display='none'; this.parentElement.classList.add('image-placeholder');">
-
-                    <div class="image-placeholder-text">
-                        <span>KIRU</span>
-                        <small>YOUR SERVER COMPANION</small>
-                    </div>
-
-                    <div class="image-overlay"></div>
-
-                    <div class="image-caption">
-                        <span>01 / KIRU PROJECT</span>
-                        <span>EST. 2026</span>
-                    </div>
-                </div>
-
-                <div class="floating-card">
-                    <div class="floating-icon">✦</div>
-                    <div>
-                        <strong>One bot.</strong>
-                        <small>Everything you need.</small>
-                    </div>
-                </div>
-            </div>
-
-        </section>
-
-        <!-- Divider -->
-        <div class="section-divider"></div>
-
-        <!-- Features -->
-        <section class="features section">
-            <div class="section-heading">
-                <span class="eyebrow">WHAT KIRU CAN DO</span>
-                <h2>Everything in <span>one place.</span></h2>
-                <p>
-                    Powerful tools to help you manage and improve
-                    your Discord community.
-                </p>
-            </div>
-
-            <div class="feature-grid">
-
-                <article class="feature-card">
-                    <div class="feature-icon">⌘</div>
-                    <span class="feature-number">01</span>
-                    <h3>Moderation</h3>
-                    <p>
-                        Keep your community organized with moderation
-                        tools and server management commands.
-                    </p>
-                </article>
-
-                <article class="feature-card">
-                    <div class="feature-icon">⚙</div>
-                    <span class="feature-number">02</span>
-                    <h3>Automation</h3>
-                    <p>
-                        Simplify repetitive tasks and make your server
-                        easier to manage.
-                    </p>
-                </article>
-
-                <article class="feature-card">
-                    <div class="feature-icon">◇</div>
-                    <span class="feature-number">03</span>
-                    <h3>Community</h3>
-                    <p>
-                        Give members useful tools and create a more
-                        engaging community experience.
-                    </p>
-                </article>
-
-                <article class="feature-card">
-                    <div class="feature-icon">◈</div>
-                    <span class="feature-number">04</span>
-                    <h3>Customization</h3>
-                    <p>
-                        Configure your server tools to fit your
-                        community's needs.
-                    </p>
-                </article>
-
-                <article class="feature-card">
-                    <div class="feature-icon">⌁</div>
-                    <span class="feature-number">05</span>
-                    <h3>Logging</h3>
-                    <p>
-                        Keep track of important server events
-                        with organized logging tools.
-                    </p>
-                </article>
-
-                <article class="feature-card">
-                    <div class="feature-icon">✧</div>
-                    <span class="feature-number">06</span>
-                    <h3>More Features</h3>
-                    <p>
-                        Discover additional tools designed to
-                        make your Discord server better.
-                    </p>
-                </article>
-
-            </div>
-        </section>
-
-        <!-- Commands -->
-        <section class="commands section">
-            <div class="commands-content">
-                <span class="eyebrow">SIMPLE. POWERFUL. EFFECTIVE.</span>
-                <h2>Control your server<br><span>with a command.</span></h2>
-                <p>
-                    Access useful tools through simple commands.
-                    Explore the documentation to learn more about
-                    available commands and configuration.
-                </p>
-
-                <a href="/docs" class="secondary-button">
-                    View All Commands →
-                </a>
-            </div>
-
-            <div class="command-window">
-                <div class="window-header">
-                    <div class="window-dots">
-                        <span></span>
-                        <span></span>
-                        <span></span>
-                    </div>
-                    <span>KIRU TERMINAL</span>
-                    <span class="window-version">V1.0</span>
-                </div>
-
-                <div class="terminal-content">
-                    <p class="terminal-muted"># Example commands</p>
-
-                    <p>
-                        <span class="terminal-prompt">/</span>
-                        <span class="terminal-command">help</span>
-                        <span class="terminal-description">— View commands</span>
-                    </p>
-
-                    <p>
-                        <span class="terminal-prompt">/</span>
-                        <span class="terminal-command">ping</span>
-                        <span class="terminal-description">— Check latency</span>
-                    </p>
-
-                    <p>
-                        <span class="terminal-prompt">/</span>
-                        <span class="terminal-command">userinfo</span>
-                        <span class="terminal-description">— User information</span>
-                    </p>
-
-                    <p>
-                        <span class="terminal-prompt">/</span>
-                        <span class="terminal-command">serverinfo</span>
-                        <span class="terminal-description">— Server information</span>
-                    </p>
-
-                    <div class="terminal-line"></div>
-
-                    <p class="terminal-success">
-                        <span>✓</span> KIRU IS READY.
-                    </p>
-                </div>
-            </div>
-        </section>
-
-        <!-- Call to action -->
-        <section class="cta-section">
-            <div class="cta-box">
-                <span class="eyebrow">READY TO GET STARTED?</span>
-                <h2>Make your server<br><span>something better.</span></h2>
-                <p>
-                    Bring Kiru into your Discord server and explore
-                    everything it has to offer.
-                </p>
-
-                <a href="YOUR_BOT_INVITE" class="primary-button">
-                    Invite Kiru <span>↗</span>
-                </a>
-            </div>
-        </section>
-
-    </main>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="footer-top">
-            <div class="footer-brand">
-                <a href="/" class="logo">KIRU<span>.</span></a>
-                <p>Your Discord, elevated.</p>
-            </div>
-
-            <div class="footer-column">
-                <h4>PRODUCT</h4>
-                <a href="/docs">Documentation</a>
-                <a href="/docs">Commands</a>
-                <a href="YOUR_BOT_INVITE">Invite Bot</a>
-            </div>
-
-            <div class="footer-column">
-                <h4>LEGAL</h4>
-                <a href="/terms">Terms of Service</a>
-                <a href="/privacy">Privacy Policy</a>
-            </div>
-
-            <div class="footer-column">
-                <h4>COMMUNITY</h4>
-                <a href="YOUR_SUPPORT_INVITE">Support Server</a>
-            </div>
+            <a href="YOUR_SUPPORT_INVITE">Support Server</a>
         </div>
 
-        <div class="footer-bottom">
-            <span>© 2026 KIRU BOT. ALL RIGHTS RESERVED.</span>
-            <span>DESIGNED WITH PRECISION.</span>
+        <div class="footer-column">
+            <h4>BOT</h4>
+            <a href="#features">Features</a>
+            <a href="#commands">Commands</a>
+            <a href="YOUR_BOT_INVITE">Invite Kiru</a>
         </div>
-    </footer>
 
-    <script>
-        const menuButton = document.getElementById("menuButton");
-        const navLinks = document.querySelector(".nav-links");
+        <div class="footer-column">
+            <h4>LEGAL</h4>
+            <a href="/terms">Terms of Service</a>
+            <a href="/privacy">Privacy Policy</a>
+        </div>
+    </div>
 
-        menuButton.addEventListener("click", () => {
-            navLinks.classList.toggle("show");
-            menuButton.classList.toggle("open");
+    <div class="footer-bottom">
+        <span>© 2026 KIRU BOT. ALL RIGHTS RESERVED.</span>
+        <span>NOT AFFILIATED WITH DISCORD INC.</span>
+    </div>
+</footer>
+
+<script>
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+
+    menuToggle.addEventListener("click", () => {
+        navLinks.classList.toggle("show");
+        menuToggle.classList.toggle("open");
+    });
+
+    navLinks.querySelectorAll("a").forEach(link => {
+        link.addEventListener("click", () => {
+            navLinks.classList.remove("show");
+            menuToggle.classList.remove("open");
         });
-
-        document.querySelectorAll(".nav-links a").forEach(link => {
-            link.addEventListener("click", () => {
-                navLinks.classList.remove("show");
-                menuButton.classList.remove("open");
-            });
-        });
-    </script>
+    });
+</script>
 
 </body>
 </html>
