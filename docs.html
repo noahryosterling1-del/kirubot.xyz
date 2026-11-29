@@ -1,94 +1,119 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kiru Bot | Documentation</title>
-    <link rel="stylesheet" href="style.css">
+    <meta name="theme-color" content="#080808">
+    <title>Documentation — Kiru Bot</title>
+    <link rel="stylesheet" href="/style.css">
+    <style>
+        .docs-layout{display:grid;grid-template-columns:220px 1fr;gap:55px;padding:65px 12% 100px}
+        .docs-sidebar{border-right:1px solid #252525;padding-right:25px}
+        .docs-sidebar h4{font-size:9px;letter-spacing:2px;color:#777;margin:25px 0 12px}
+        .docs-sidebar a{display:block;color:#888;font-size:11px;padding:10px 0}
+        .docs-sidebar a:hover{color:#fff}
+        .docs-content{max-width:800px}
+        .docs-content h1{font-size:48px;letter-spacing:-2px;margin:15px 0}
+        .docs-content h1 span{color:#777}
+        .docs-content h2{font-size:22px;margin:42px 0 13px}
+        .docs-content p,.docs-content li{font-size:12px;line-height:2;color:#999}
+        .docs-content ul{padding-left:20px;margin-top:12px}
+        .docs-note{border:1px solid #333;background:#111;padding:18px;margin:22px 0;color:#aaa;font-size:11px;line-height:1.8}
+        .docs-code{background:#111;border:1px solid #292929;padding:15px;margin:15px 0;color:#ddd;font-family:monospace;font-size:12px;overflow-wrap:anywhere}
+        @media(max-width:700px){.docs-layout{grid-template-columns:1fr;padding:45px 7%}.docs-sidebar{border-right:0;border-bottom:1px solid #252525;padding-bottom:15px}.docs-content h1{font-size:38px}}
+    </style>
 </head>
 <body>
-
-<header>
-    <a href="index.html" class="logo">KIRU<span>.</span></a>
-    <nav>
-        <a href="docs.html">Documentation</a>
-        <a href="terms.html">Terms</a>
-        <a href="privacy.html">Privacy</a>
+<header class="navbar">
+    <a href="/" class="logo">KIRU<span>.</span></a>
+    <nav class="nav-links" id="navLinks">
+        <a href="/">Home</a><a href="/#features">Features</a><a href="/#commands">Commands</a>
+        <a href="/docs" class="active">Docs</a><a href="YOUR_SUPPORT_INVITE">Support</a>
     </nav>
+    <a href="YOUR_BOT_INVITE" class="nav-invite">Add to Discord ↗</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
 </header>
 
-<main>
-    <div class="hero">
-        <span>KNOWLEDGE BASE / KIRU</span>
-        <h1>Documentation.</h1>
-        <p>Everything you need to know about using Kiru Bot.</p>
+<div class="docs-layout">
+    <aside class="docs-sidebar">
+        <h4>GETTING STARTED</h4>
+        <a href="#introduction">Introduction</a>
+        <a href="#invite">Inviting Kiru</a>
+        <a href="#permissions">Permissions</a>
+        <h4>USING KIRU</h4>
+        <a href="#commands">Commands</a>
+        <a href="#moderation">Moderation</a>
+        <a href="#configuration">Configuration</a>
+        <h4>HELP</h4>
+        <a href="#troubleshooting">Troubleshooting</a>
+        <a href="YOUR_SUPPORT_INVITE">Support Server ↗</a>
+    </aside>
+
+    <main class="docs-content">
+        <span class="eyebrow">KIRU / DOCUMENTATION</span>
+        <h1>Documentation<span>.</span></h1>
+        <p>Welcome to the official Kiru documentation. Find information about inviting the bot, setting up permissions, and using its available tools.</p>
+
+        <div class="docs-note">
+            Documentation note: Kiru's exact commands and features may change between versions. Check the bot's live help command for the current list.
+        </div>
+
+        <h2 id="introduction">01. Introduction</h2>
+        <p>Kiru is an all-in-one Discord bot designed to provide server management, moderation, automation, and community tools in one place.</p>
+
+        <h2 id="invite">02. Inviting Kiru</h2>
+        <p>To add Kiru to a Discord server, use the official invite link below. You must have permission to manage the server or invite applications.</p>
+        <div class="docs-code"><a href="YOUR_BOT_INVITE">Invite Kiru to your server ↗</a></div>
+
+        <h2 id="permissions">03. Permissions</h2>
+        <p>Only grant the permissions Kiru needs for the features you intend to use. Some moderation or management functions may require additional Discord permissions.</p>
+        <ul>
+            <li>Manage Messages — for supported message moderation features.</li>
+            <li>Moderate Members — for supported timeout actions.</li>
+            <li>View Channels — to access channels where the bot is permitted.</li>
+            <li>Send Messages — to respond to commands.</li>
+            <li>Embed Links — for supported rich message responses.</li>
+            <li>Read Message History — where a feature requires message context.</li>
+        </ul>
+        <p>Do not grant Administrator unless it is genuinely necessary for your configuration.</p>
+
+        <h2 id="commands">04. Commands</h2>
+        <p>Use the bot's help command to see the commands currently enabled for your server. The following are examples of common command categories, not a guarantee that every command is currently available.</p>
+        <div class="docs-code">/help — View available commands<br>/ping — Check bot latency<br>/userinfo — View user information<br>/serverinfo — View server information</div>
+
+        <h2 id="moderation">05. Moderation</h2>
+        <p>Where moderation commands are available, use them responsibly and follow your server rules. Make sure the bot has the required permissions and that its role is positioned appropriately in your server's role hierarchy.</p>
+
+        <h2 id="configuration">06. Configuration</h2>
+        <p>Available settings depend on the features enabled by the current bot version. Follow the relevant in-bot setup instructions and make sure configuration changes are made by trusted server administrators.</p>
+
+        <h2 id="troubleshooting">07. Troubleshooting</h2>
+        <ul>
+            <li>If Kiru does not respond, check that it is online and can view the channel.</li>
+            <li>If a command fails, check your permissions and the bot's role position.</li>
+            <li>If a feature is unavailable, check whether it is supported or enabled.</li>
+            <li>If the problem continues, ask for help in the official support server.</li>
+        </ul>
+        <div class="docs-note">
+            Need help? Visit the <a href="YOUR_SUPPORT_INVITE">Kiru Support Server ↗</a>.
+        </div>
+    </main>
+</div>
+
+<footer class="footer">
+    <div class="footer-main">
+        <div class="footer-brand"><a href="/" class="logo">KIRU<span>.</span></a><p>One bot. Every tool.</p></div>
+        <div class="footer-column"><h4>GENERAL</h4><a href="/">Home</a><a href="/docs">Documentation</a><a href="YOUR_SUPPORT_INVITE">Support</a></div>
+        <div class="footer-column"><h4>BOT</h4><a href="/#features">Features</a><a href="/#commands">Commands</a><a href="YOUR_BOT_INVITE">Invite Kiru</a></div>
+        <div class="footer-column"><h4>LEGAL</h4><a href="/terms">Terms of Service</a><a href="/privacy">Privacy Policy</a></div>
     </div>
-
-    <section>
-        <h2>Getting Started</h2>
-        <p>Welcome to Kiru, your all-in-one Discord bot.</p>
-        <ol>
-            <li>Invite Kiru to your Discord server.</li>
-            <li>Give the bot the permissions it needs.</li>
-            <li>Use <code>/help</code> to explore available commands.</li>
-            <li>Configure the modules you want to use.</li>
-        </ol>
-        <a class="button" href="YOUR_BOT_INVITE">Invite Kiru</a>
-    </section>
-
-    <section>
-        <h2>Moderation</h2>
-        <p>Manage your Discord server with moderation tools.</p>
-        <ul>
-            <li>Ban and kick members.</li>
-            <li>Timeout members.</li>
-            <li>Issue warnings.</li>
-            <li>View moderation records.</li>
-        </ul>
-    </section>
-
-    <section>
-        <h2>AutoMod</h2>
-        <p>Protect your community using automated moderation.</p>
-        <ul>
-            <li>Spam detection</li>
-            <li>Bad word filtering</li>
-            <li>Link filtering</li>
-            <li>Automated moderation actions</li>
-        </ul>
-    </section>
-
-    <section>
-        <h2>Tickets</h2>
-        <p>Create support panels and allow members to contact your staff team privately.</p>
-    </section>
-
-    <section>
-        <h2>Economy & Leveling</h2>
-        <p>Give your members an interactive community experience with virtual currency, levels, and rewards.</p>
-    </section>
-
-    <section>
-        <h2>Giveaways</h2>
-        <p>Host giveaways and manage community events.</p>
-    </section>
-
-    <section>
-        <h2>Reaction Roles</h2>
-        <p>Allow members to assign themselves roles using role menus.</p>
-    </section>
-
-    <section>
-        <h2>Support</h2>
-        <p>Need assistance with Kiru?</p>
-        <a class="button" href="YOUR_SUPPORT_INVITE">Join Support Server</a>
-    </section>
-</main>
-
-<footer>
-    <p>© 2026 KIRU BOT. All rights reserved.</p>
-    <p>kirubot.xyz</p>
+    <div class="footer-bottom"><span>© 2026 KIRU BOT. ALL RIGHTS RESERVED.</span><span>NOT AFFILIATED WITH DISCORD INC.</span></div>
 </footer>
-
+<script>
+const toggle=document.getElementById("menuToggle"),nav=document.getElementById("navLinks");
+toggle.addEventListener("click",()=>nav.classList.toggle("show"));
+nav.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>nav.classList.remove("show")));
+</script>
 </body>
 </html>
