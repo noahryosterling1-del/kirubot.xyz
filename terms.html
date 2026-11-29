@@ -1,85 +1,104 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kiru Bot | Terms of Service</title>
-    <link rel="stylesheet" href="style.css">
+    <meta name="theme-color" content="#080808">
+    <title>Terms of Service — Kiru Bot</title>
+    <link rel="stylesheet" href="/style.css">
+    <style>
+        .legal-wrap{max-width:850px;margin:auto;padding:80px 25px 110px}
+        .legal-wrap h1{font-size:48px;letter-spacing:-2px;margin:15px 0}
+        .legal-wrap h1 span{color:#777}
+        .legal-wrap .updated{color:#666;font-size:10px;letter-spacing:1px;margin-bottom:35px}
+        .legal-wrap h2{font-size:18px;margin:35px 0 12px}
+        .legal-wrap p,.legal-wrap li{font-size:12px;line-height:2;color:#999}
+        .legal-wrap ul{padding-left:20px;margin-top:10px}
+        .legal-note{background:#111;border:1px solid #333;padding:18px;margin:25px 0;color:#aaa;font-size:11px;line-height:1.8}
+        @media(max-width:700px){.legal-wrap{padding:55px 7%}.legal-wrap h1{font-size:38px}}
+    </style>
 </head>
 <body>
-
-<header>
-    <a href="index.html" class="logo">KIRU<span>.</span></a>
-    <nav>
-        <a href="docs.html">Documentation</a>
-        <a href="terms.html">Terms</a>
-        <a href="privacy.html">Privacy</a>
+<header class="navbar">
+    <a href="/" class="logo">KIRU<span>.</span></a>
+    <nav class="nav-links" id="navLinks">
+        <a href="/">Home</a><a href="/#features">Features</a><a href="/#commands">Commands</a>
+        <a href="/docs">Docs</a><a href="YOUR_SUPPORT_INVITE">Support</a>
     </nav>
+    <a href="YOUR_BOT_INVITE" class="nav-invite">Add to Discord ↗</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
 </header>
 
-<main>
-    <div class="hero">
-        <span>LEGAL / KIRU</span>
-        <h1>Terms of Service.</h1>
-        <p>Last updated: November 29, 2026</p>
+<main class="legal-wrap">
+    <span class="eyebrow">KIRU / LEGAL</span>
+    <h1>Terms of Service<span>.</span></h1>
+    <p class="updated">LAST UPDATED: NOVEMBER 29, 2026</p>
+
+    <div class="legal-note">
+        Please read these terms before using Kiru. Replace the operator and contact placeholders below with accurate information before publishing this policy.
     </div>
 
-    <section>
-        <h2>1. Acceptance of Terms</h2>
-        <p>By using Kiru Bot or visiting kirubot.xyz, you agree to these Terms of Service. If you do not agree, please stop using the service.</p>
-    </section>
+    <h2>1. Acceptance of Terms</h2>
+    <p>By inviting, accessing, or using Kiru Bot ("Kiru" or the "Service"), you agree to these Terms of Service. If you do not agree, do not use the Service.</p>
 
-    <section>
-        <h2>2. Eligibility</h2>
-        <p>You must be legally permitted to use the service under the laws applicable to you. If required, a parent or legal guardian must review and agree to these terms.</p>
-    </section>
+    <h2>2. Use of the Service</h2>
+    <p>You agree to use Kiru in accordance with Discord's Terms of Service, Community Guidelines, applicable laws, and the rules of the servers where you use it.</p>
+    <p>You must not use Kiru to harass others, disrupt communities, violate another person's rights, or attempt to interfere with the Service.</p>
 
-    <section>
-        <h2>3. Acceptable Usage</h2>
-        <p>You agree not to:</p>
-        <ul>
-            <li>Abuse or exploit Kiru's features.</li>
-            <li>Attempt to disrupt the bot or its infrastructure.</li>
-            <li>Use Kiru for illegal activities.</li>
-            <li>Exploit bugs or vulnerabilities.</li>
-            <li>Use Kiru to harass or harm other users.</li>
-            <li>Attempt unauthorized access to systems or data.</li>
-        </ul>
-    </section>
+    <h2>3. Server Responsibilities</h2>
+    <p>Server owners and administrators are responsible for their server configuration, permissions, moderation decisions, and the way they use Kiru's features. You should only grant the bot permissions needed for your intended use.</p>
 
-    <section>
-        <h2>4. Service Availability</h2>
-        <p>Kiru is provided on an as-available basis. We do not guarantee uninterrupted operation or that every feature will always be available.</p>
-    </section>
+    <h2>4. Availability and Changes</h2>
+    <p>Kiru is provided on an as-available basis. Features may be updated, changed, temporarily unavailable, or discontinued. We do not guarantee uninterrupted operation or that every feature will always be available.</p>
 
-    <section>
-        <h2>5. Suspension</h2>
-        <p>Access to Kiru may be restricted if someone abuses the service, violates these terms, or creates a security risk.</p>
-    </section>
+    <h2>5. Acceptable Use</h2>
+    <p>You may not:</p>
+    <ul>
+        <li>Use Kiru to break Discord's rules or applicable laws.</li>
+        <li>Attempt to exploit, disrupt, or abuse the Service.</li>
+        <li>Use the bot to threaten, harass, or harm other users.</li>
+        <li>Attempt to access systems or data without authorization.</li>
+        <li>Misrepresent your affiliation with the Kiru project.</li>
+    </ul>
 
-    <section>
-        <h2>6. Third-Party Services</h2>
-        <p>Kiru uses Discord and may rely on external hosting and infrastructure providers. Their own terms and privacy policies apply.</p>
-        <p>Kiru is an independent application and is not affiliated with or endorsed by Discord Inc.</p>
-    </section>
+    <h2>6. Moderation Features</h2>
+    <p>Kiru may provide tools that assist server administrators. The people operating a Discord server remain responsible for their moderation decisions. Bot responses and automated actions should be reviewed and configured appropriately.</p>
 
-    <section>
-        <h2>7. Changes to Terms</h2>
-        <p>These terms may be updated when necessary. Updated terms will be published on this page.</p>
-    </section>
+    <h2>7. Third-Party Services</h2>
+    <p>Kiru operates through Discord and may rely on third-party infrastructure. Your use of Discord and other third-party services is also governed by their own terms and policies.</p>
 
-    <section>
-        <h2>8. Contact</h2>
-        <p>For questions about these terms, contact us through:</p>
-        <a href="YOUR_SUPPORT_INVITE">Kiru Support Server</a>
-        <p>Operator: YOUR_OPERATOR_NAME</p>
-    </section>
+    <h2>8. Disclaimer</h2>
+    <p>To the extent permitted by applicable law, Kiru is provided without warranties of any kind. We do not guarantee that the Service will be error-free, uninterrupted, or suitable for every purpose.</p>
+
+    <h2>9. Limitation of Liability</h2>
+    <p>To the extent permitted by applicable law, the Kiru operators are not liable for indirect or consequential losses arising from use of the Service. Nothing in these terms excludes liability where doing so would be unlawful.</p>
+
+    <h2>10. Changes to These Terms</h2>
+    <p>These terms may be updated from time to time. Continued use of Kiru after updated terms are published means you accept the revised terms, to the extent permitted by law.</p>
+
+    <h2>11. Contact</h2>
+    <p>For questions about these terms, contact the Kiru team through the official support server: <a href="YOUR_SUPPORT_INVITE">Kiru Support ↗</a>.</p>
+
+    <div class="legal-note">
+        Operator: YOUR_OPERATOR_NAME<br>
+        Contact: YOUR_CONTACT_EMAIL
+    </div>
 </main>
 
-<footer>
-    <p>© 2026 KIRU BOT. All rights reserved.</p>
-    <p>kirubot.xyz</p>
+<footer class="footer">
+    <div class="footer-main">
+        <div class="footer-brand"><a href="/" class="logo">KIRU<span>.</span></a><p>One bot. Every tool.</p></div>
+        <div class="footer-column"><h4>GENERAL</h4><a href="/">Home</a><a href="/docs">Documentation</a><a href="YOUR_SUPPORT_INVITE">Support</a></div>
+        <div class="footer-column"><h4>BOT</h4><a href="/#features">Features</a><a href="/#commands">Commands</a><a href="YOUR_BOT_INVITE">Invite Kiru</a></div>
+        <div class="footer-column"><h4>LEGAL</h4><a href="/terms">Terms of Service</a><a href="/privacy">Privacy Policy</a></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 KIRU BOT. ALL RIGHTS RESERVED.</span><span>NOT AFFILIATED WITH DISCORD INC.</span></div>
 </footer>
-
+<script>
+const toggle=document.getElementById("menuToggle"),nav=document.getElementById("navLinks");
+toggle.addEventListener("click",()=>nav.classList.toggle("show"));
+nav.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>nav.classList.remove("show")));
+</script>
 </body>
 </html>
