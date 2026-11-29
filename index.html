@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kiru Bot | All-in-One Discord Bot</title>
+    <meta name="description" content="Kiru is your all-in-one Discord bot.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #080808;
+            color: #fff;
+            font-family: Arial, sans-serif;
+        }
+
+        nav {
+            height: 75px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 8%;
+            border-bottom: 1px solid #222;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+            letter-spacing: 4px;
+        }
+
+        .logo span {
+            color: #888;
+        }
+
+        nav a {
+            color: #aaa;
+            text-decoration: none;
+            margin-left: 25px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: white;
+        }
+
+        .hero {
+            min-height: 650px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 70px 10%;
+            background: radial-gradient(circle at 80% 50%, #252525, #080808 55%);
+        }
+
+        .hero-content {
+            max-width: 550px;
+        }
+
+        .tag {
+            color: #aaa;
+            border: 1px solid #444;
+            padding: 9px 15px;
+            border-radius: 30px;
+            font-size: 12px;
+        }
+
+        h1 {
+            font-size: 75px;
+            margin: 30px 0 20px;
+            letter-spacing: -4px;
+        }
+
+        h1 span {
+            color: #777;
+        }
+
+        .description {
+            color: #999;
+            line-height: 1.8;
+            font-size: 16px;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 15px;
+            margin-top: 30px;
+        }
+
+        .button {
+            padding: 14px 22px;
+            text-decoration: none;
+            border-radius: 7px;
+            font-weight: bold;
+            font-size: 13px;
+        }
+
+        .primary {
+            background: white;
+            color: black;
+        }
+
+        .secondary {
+            border: 1px solid #444;
+            color: white;
+        }
+
+        .anime {
+            width: 350px;
+            height: 430px;
+            background: linear-gradient(145deg, #292929, #101010);
+            border: 1px solid #444;
+            border-radius: 180px 180px 20px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .anime img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .stats {
+            display: flex;
+            justify-content: center;
+            gap: 100px;
+            padding: 35px;
+            border-top: 1px solid #222;
+            border-bottom: 1px solid #222;
+        }
+
+        .stat {
+            text-align: center;
+        }
+
+        .stat h2 {
+            font-size: 27px;
+        }
+
+        .stat p {
+            color: #777;
+            font-size: 11px;
+            margin-top: 8px;
+            letter-spacing: 2px;
+        }
+
+        .section {
+            padding: 100px 10%;
+        }
+
+        .section-title {
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        .section-description {
+            color: #888;
+            margin-bottom: 40px;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+        }
+
+        .feature {
+            background: #111;
+            border: 1px solid #292929;
+            border-radius: 12px;
+            padding: 30px;
+            transition: .2s;
+        }
+
+        .feature:hover {
+            border-color: #777;
+            transform: translateY(-5px);
+        }
+
+        .feature h3 {
+            margin-bottom: 12px;
+        }
+
+        .feature p {
+            color: #888;
+            font-size: 13px;
+            line-height: 1.7;
+        }
+
+        .commands {
+            background: #101010;
+            border: 1px solid #292929;
+            border-radius: 12px;
+            overflow: hidden;
+        }
+
+        .command {
+            display: flex;
+            justify-content: space-between;
+            padding: 20px;
+            border-bottom: 1px solid #292929;
+        }
+
+        .command:last-child {
+            border: none;
+        }
+
+        .command span {
+            color: #888;
+        }
+
+        .cta {
+            text-align: center;
+            padding: 90px 20px;
+            background: radial-gradient(circle, #252525, #080808 70%);
+        }
+
+        .cta h2 {
+            font-size: 45px;
+            margin-bottom: 20px;
+        }
+
+        .cta p {
+            color: #888;
+            margin-bottom: 30px;
+        }
+
+        footer {
+            padding: 30px 8%;
+            border-top: 1px solid #222;
+            display: flex;
+            justify-content: space-between;
+            color: #666;
+            font-size: 12px;
+        }
+
+        @media(max-width: 800px) {
+            .hero {
+                flex-direction: column;
+                text-align: center;
+                gap: 50px;
+            }
+
+            h1 {
+                font-size: 55px;
+            }
+
+            .buttons {
+                justify-content: center;
+            }
+
+            .features {
+                grid-template-columns: 1fr;
+            }
+
+            .stats {
+                gap: 25px;
+                flex-wrap: wrap;
+            }
+
+            .anime {
+                width: 280px;
+                height: 350px;
+            }
+
+            nav {
+                padding: 0 5%;
+            }
+
+            nav a {
+                margin-left: 8px;
+                font-size: 11px;
+            }
+
+            footer {
+                flex-direction: column;
+                gap: 15px;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">KIRU<span>.</span></div>
+
+    <div>
+        <a href="#features">Features</a>
+        <a href="#commands">Commands</a>
+        <a href="#support">Support</a>
+    </div>
+</nav>
+
+<section class="hero">
+
+    <div class="hero-content">
+        <span class="tag">ALL-IN-ONE DISCORD BOT</span>
+
+        <h1>ONE BOT.<br><span>EVERY TOOL.</span></h1>
+
+        <p class="description">
+            Meet Kiru. Your complete Discord server companion.
+            Moderation, automation, entertainment and management
+            combined into one powerful bot.
+        </p>
+
+        <div class="buttons">
+            <a class="button primary"
+               href="https://discord.com/oauth2/authorize?client_id=YOUR_BOT_ID&scope=bot%20applications.commands&permissions=8">
+                ADD TO DISCORD ↗
+            </a>
+
+            <a class="button secondary" href="#features">
+                EXPLORE FEATURES
+            </a>
+        </div>
+    </div>
+
+    <div class="anime">
+        <!-- Replace with your anime boy image -->
+        <img src="anime-boy.png" alt="Kiru anime character">
+    </div>
+
+</section>
+
+<div class="stats">
+    <div class="stat">
+        <h2>01</h2>
+        <p>ALL-IN-ONE</p>
+    </div>
+
+    <div class="stat">
+        <h2>24/7</h2>
+        <p>ONLINE</p>
+    </div>
+
+    <div class="stat">
+        <h2>100+</h2>
+        <p>FEATURES</p>
+    </div>
+
+    <div class="stat">
+        <h2>∞</h2>
+        <p>POSSIBILITIES</p>
+    </div>
+</div>
+
+<section class="section" id="features">
+
+    <h2 class="section-title">Everything you need.</h2>
+
+    <p class="section-description">
+        One bot to manage your entire Discord server.
+    </p>
+
+    <div class="features">
+
+        <div class="feature">
+            <h3>Moderation</h3>
+            <p>Ban, kick, timeout, warn and manage your members.</p>
+        </div>
+
+        <div class="feature">
+            <h3>AutoMod</h3>
+            <p>Automated spam protection and server security.</p>
+        </div>
+
+        <div class="feature">
+            <h3>Tickets</h3>
+            <p>Professional ticket systems and staff support.</p>
+        </div>
+
+        <div class="feature">
+            <h3>Economy</h3>
+            <p>Balances, rewards, currency and member progression.</p>
+        </div>
+
+        <div class="feature">
+            <h3>Giveaways</h3>
+            <p>Host giveaways and community events.</p>
+        </div>
+
+        <div class="feature">
+            <h3>Reaction Roles</h3>
+            <p>Let members customize their server roles.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="section" id="commands">
+
+    <h2 class="section-title">Popular commands.</h2>
+
+    <p class="section-description">
+        Everything accessible through simple commands.
+    </p>
+
+    <div class="commands">
+
+        <div class="command">
+            <b>/help</b>
+            <span>General</span>
+        </div>
+
+        <div class="command">
+            <b>/ban</b>
+            <span>Moderation</span>
+        </div>
+
+        <div class="command">
+            <b>/ticket panel</b>
+            <span>Support</span>
+        </div>
+
+        <div class="command">
+            <b>/automod</b>
+            <span>Security</span>
+        </div>
+
+        <div class="command">
+            <b>/giveaway</b>
+            <span>Community</span>
+        </div>
+
+    </div>
+</section>
+
+<section class="cta" id="support">
+
+    <h2>Meet Kiru.</h2>
+
+    <p>
+        Take your Discord server to the next level.
+        Everything you need, in one place.
+    </p>
+
+    <a class="button primary"
+       href="https://discord.com/oauth2/authorize?client_id=YOUR_BOT_ID&scope=bot%20applications.commands&permissions=8">
+        INVITE KIRU ↗
+    </a>
+
+</section>
+
+<footer>
+    <div>KIRU BOT © 2026</div>
+    <div>kirubot.xyz</div>
+</footer>
+
+</body>
+</html>
